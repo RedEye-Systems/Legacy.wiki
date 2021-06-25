@@ -12,5 +12,5 @@
 > 1. [Profiling](https://github.com/juliamauri/RedEye-Engine/wiki/Profiling)
 
 2. [Code Style](https://github.com/juliamauri/RedEye-Engine/wiki/Code-Style)
-3. [Release Versions](https://github.com/juliamauri/RedEye-Engine/wiki/Release-Versions)
+3. [Release Version Notes](https://github.com/juliamauri/RedEye-Engine/wiki/Release-Version-Notes)
 4. [Libraries Used](https://github.com/juliamauri/RedEye-Engine/wiki/Libraries-Used)
