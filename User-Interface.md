@@ -1,3 +1,23 @@
+# User Actions
+### Shortcuts
+* F1 to toggle showing Editor
+### Camera Controls
+* Left click to select a game object.
+* While Right clicking, free look around
+* While Right clicking, WASD movement
+* While Right clicking, SPACE_BAR elevates camera
+* Holding SHIFT duplicates movement speed.
+* Mouse wheel zooms in and out
+* Alt + Left click orbits object
+* F focuses editor camera on selected Game Object enclosing its geometry.
+### Scene Playback Controls
+* Play: only needs a main camera in scene (created at scene start by default)
+* Tick: calls next frame and pauses
+* Restart/Pause/Stop...
+### Supported Drag & Drop
+* Any **File, Folder and .zip** dropped will copy to assets on the current directory of assets panel and the Read Assets Changes from filesystem will detect and import automatically.
+
+# Graphic User Interface
 ## File
 * **New Scene**: Empty the scene with non scene resource linked.
 * **Save Scene**: Save current scene.
